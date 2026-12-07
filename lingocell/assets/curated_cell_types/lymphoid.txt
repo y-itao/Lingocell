@@ -1,0 +1,119 @@
+memory B cell
+CD4-positive, CD25-positive, alpha-beta regulatory T cell
+naive B cell
+group 3 innate lymphoid cell, human
+CD4-positive, alpha-beta memory T cell
+effector memory CD8-positive, alpha-beta T cell, terminally differentiated
+CD16-negative, CD56-bright natural killer cell, human
+CD34-negative, CD117-positive innate lymphoid cell, human
+central memory CD4-positive, alpha-beta T cell
+plasmablast
+B cell
+follicular B cell
+plasma cell
+T follicular helper cell
+CD8-positive, alpha-beta memory T cell
+group 3 innate lymphoid cell
+naive thymus-derived CD4-positive, alpha-beta T cell
+neutrophil
+naive thymus-derived CD8-positive, alpha-beta T cell
+tonsil germinal center B cell
+CD8-positive, alpha-beta memory T cell, CD45RO-positive
+CD4-positive, alpha-beta T cell
+regulatory T cell
+CD8-positive, alpha-beta T cell
+effector memory CD4-positive, alpha-beta T cell
+classical monocyte
+natural killer cell
+immature innate lymphoid cell
+gamma-delta T cell
+alpha-beta T cell
+CD16-positive, CD56-dim natural killer cell, human
+plasmacytoid dendritic cell
+macrophage
+activated CD8-positive, alpha-beta T cell
+innate lymphoid cell
+dendritic cell, human
+stromal cell of pancreas
+CD8-alpha alpha positive, gamma-delta intraepithelial T cell
+centroblast
+memory T cell
+activated CD4-positive, alpha-beta T cell
+effector memory CD4-positive, alpha-beta T cell, terminally differentiated
+non-classical monocyte
+germinal center B cell
+conventional dendritic cell
+CD4-positive helper T cell
+effector memory CD8-positive, alpha-beta T cell
+endothelial cell
+mucosal invariant T cell
+endothelial cell of vascular tree
+mature NK T cell
+monocyte
+centrocyte
+central memory CD8-positive, alpha-beta T cell
+T cell
+immature B cell
+T follicular regulatory cell
+dendritic cell
+mast cell
+lymphocyte
+mature alpha-beta T cell
+exhausted T cell
+endothelial cell of lymphatic vessel
+fibroblast
+IgG plasma cell
+mesenchymal lymphangioblast
+effector CD8-positive, alpha-beta T cell
+stromal cell
+intermediate monocyte
+follicular dendritic cell
+CD4-positive, alpha-beta cytotoxic T cell
+precursor B cell
+myeloid cell
+CD34-positive, CD56-positive, CD117-positive common innate lymphoid precursor, human
+pericyte
+granulocyte
+CD8-positive, alpha-beta cytotoxic T cell
+myeloid dendritic cell
+group 1 innate lymphoid cell
+pro-B cell
+smooth muscle cell
+mononuclear phagocyte
+vein endothelial cell
+inflammatory macrophage
+mesothelial cell
+monocyte-derived dendritic cell
+T-helper 1 cell
+endothelial cell of artery
+type EC enteroendocrine cell
+capillary endothelial cell
+glial cell
+T-helper 17 cell
+immature alpha-beta T cell
+colon macrophage
+IgA plasma cell
+NKp44-negative group 3 innate lymphoid cell, human
+alveolar macrophage
+adipocyte
+cycling T cell
+group 2 innate lymphoid cell
+NKp44-positive group 3 innate lymphoid cell, human
+fibroblastic reticular cell
+transit amplifying cell
+vascular associated smooth muscle cell
+motor neuron
+myofibroblast cell
+plasmacytoid dendritic cell, human
+reticular cell
+Langerhans cell
+basophil
+epithelial cell
+intestine goblet cell
+TREM2-positive macrophage
+colon epithelial cell
+colonocyte
+enteroendocrine cell
+enteroglial cell
+gastrointestinal tract (lamina propria) macrophage
+professional antigen presenting cell

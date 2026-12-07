@@ -1,0 +1,15 @@
+{
+ "cells": [
+  2,
+  6,
+  8,
+  11
+ ],
+ "max_new_tokens": 64,
+ "descriptions": [
+  "This sample consists of a basal cell, Undifferentiated; mitotic stem cell for other epithelial cell types; rounded or elliptical with little cytoplasm and few organelles; contain cytokeratin intermediate filament. It originates from the breast of a normal female during ad",
+  "This sample consists of a natural killer cell, lymphocyte that can spontaneously kill a variety of target cells without prior antigenic activation via germline encoded activation receptors and also regulate immune responses via cytokine release and direct contact with other cells. It originates",
+  "This sample consists of a mast cell, cell that is found in almost all tissues containing numerous basophilic granules and capable of releasing large amounts of histamine and heparin upon activation. Progenitors leave bone marrow and mature in connective and mucosal",
+  "This sample consists of a nasal mucosa goblet cell, goblet cell located in the nasal epithelium. It originates from the respiratory airway of a normal male during early embryonic stage. This cell is associated with Genes up-regulated by reactive"
+ ]
+}

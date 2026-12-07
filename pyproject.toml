@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lingocell"
+dynamic = ["version"]
+description = "LingoCell: a unified transcriptome model linking cell expression, natural language and tissue context (inference and downstream analysis)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Yitao Yang" },
+    { name = "Wanzhe Xu" },
+    { name = "Zhenhua Zhang" },
+    { name = "Yang Cui" },
+    { name = "Xin Yu" },
+    { name = "Wenchao Gu" },
+    { name = "Junjian Wang" },
+    { name = "Kenta Nakai" },
+]
+keywords = ["single-cell", "spatial transcriptomics", "foundation model", "virtual perturbation", "cell annotation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "torch>=2.1",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=2.0",
+    "anndata>=0.10",
+    "scikit-learn>=1.3,<1.7",
+    "safetensors>=0.4",
+    "transformers>=4.38",
+    "huggingface-hub>=0.23",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+analysis = ["scanpy>=1.10", "pynndescent<0.6", "leidenalg", "igraph", "scib-metrics>=0.5", "matplotlib>=3.7", "seaborn>=0.12"]
+download = ["gdown>=5.0"]
+image = ["torchvision", "timm", "pillow"]
+dev = ["pytest"]
+
+[project.scripts]
+lingocell-embed = "lingocell.cli:embed_main"
+lingocell-describe = "lingocell.cli:describe_main"
+lingocell-embed-spatial = "lingocell.cli:embed_spatial_main"
+
+[project.urls]
+Homepage = "https://github.com/y-itao/Lingocell"
+WebServer = "https://lingocell.com/"
+
+[tool.setuptools.dynamic]
+version = { attr = "lingocell._version.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["lingocell*"]
+
+[tool.setuptools.package-data]
+lingocell = ["assets/*.json", "assets/genelists/*.txt", "assets/curated_cell_types/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

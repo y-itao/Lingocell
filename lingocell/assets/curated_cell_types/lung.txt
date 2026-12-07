@@ -1,0 +1,237 @@
+B cell
+B-1a B cell
+B-1b B cell
+CD14-low, CD16-positive monocyte
+CD14-positive monocyte
+CD16-negative, CD56-bright natural killer cell, human
+CD16-positive, CD56-dim natural killer cell, human
+CD1c-positive myeloid dendritic cell
+CD34-positive, CD56-positive, CD117-positive common innate lymphoid precursor, human
+CD4-positive helper T cell
+CD4-positive, CD25-positive, alpha-beta regulatory T cell
+CD4-positive, alpha-beta T cell
+CD4-positive, alpha-beta memory T cell
+CD4-positive, alpha-beta thymocyte
+CD8-positive, alpha-beta T cell
+CD8-positive, alpha-beta cytotoxic T cell
+CD8-positive, alpha-beta memory T cell
+CD8-positive, alpha-beta memory T cell, CD45RO-positive
+CD8-positive, alpha-beta thymocyte
+IgA plasma cell
+IgG plasma cell
+M cell of gut
+Schwann cell
+Schwann cell precursor
+T cell
+T follicular helper cell
+T-helper 17 cell
+acinar cell
+adventitial cell
+adventitial fibroblast
+airway submucosal gland collecting duct epithelial cell
+airway submucosal gland duct basal cell
+alpha-beta T cell
+alternatively activated macrophage
+alveolar adventitial fibroblast
+alveolar capillary type 1 endothelial cell
+alveolar capillary type 2 endothelial cell
+alveolar macrophage
+alveolar type 1 fibroblast cell
+basal cell
+basal cell of epithelium of bronchus
+basophil
+blood vessel endothelial cell
+blood vessel smooth muscle cell
+bronchial goblet cell
+bronchial smooth muscle cell
+bronchiolar smooth muscle cell
+bronchus fibroblast of lung
+brush cell of tracheobronchial tree
+capillary endothelial cell
+cell of skeletal muscle
+central memory CD4-positive, alpha-beta T cell
+central memory CD8-positive, alpha-beta T cell
+chondrocyte
+ciliated cell
+ciliated epithelial cell
+classical monocyte
+club cell
+colon epithelial cell
+common myeloid progenitor
+connective tissue cell
+conventional dendritic cell
+cord blood hematopoietic stem cell
+cycling pulmonary alveolar type 2 cell
+dendritic cell
+dendritic cell, human
+deuterosomal cell
+early lymphoid progenitor
+early pro-B cell
+effector CD4-positive, alpha-beta T cell
+effector memory CD4-positive, alpha-beta T cell
+effector memory CD4-positive, alpha-beta T cell, terminally differentiated
+effector memory CD8-positive, alpha-beta T cell
+effector memory CD8-positive, alpha-beta T cell, terminally differentiated
+elicited macrophage
+endocrine cell
+endothelial cell
+endothelial cell of arteriole
+endothelial cell of artery
+endothelial cell of lymphatic vessel
+endothelial cell of respiratory system lymphatic vessel
+endothelial cell of vascular tree
+enterocyte
+enteroendocrine cell
+epithelial cell
+epithelial cell of lower respiratory tract
+epithelial cell of lung
+epithelial cell of pancreas
+erythroblast
+erythrocyte
+erythroid lineage cell
+erythroid progenitor cell
+fetal pre-type II pulmonary alveolar epithelial cell
+fibroblast
+fibroblast of lung
+fraction A pre-pro B cell
+gamma-delta T cell
+germinal center B cell
+glial cell
+goblet cell
+granulocyte
+granulocyte monocyte progenitor cell
+group 1 innate lymphoid cell
+group 2 innate lymphoid cell
+group 3 innate lymphoid cell
+group 3 innate lymphoid cell, human
+helper T cell
+hematopoietic cell
+hematopoietic multipotent progenitor cell
+hematopoietic stem cell
+hepatic stellate cell
+hepatocyte
+immature B cell
+immature alpha-beta T cell
+immature innate lymphoid cell
+innate lymphoid cell
+intermediate monocyte
+interstitial cell of Cajal
+intestinal epithelial cell
+intestinal tuft cell
+ionocyte
+kidney loop of Henle epithelial cell
+large pre-B-II cell
+late pro-B cell
+leukocyte
+lung interstitial macrophage
+lung macrophage
+lung megakaryocyte
+lung microvascular endothelial cell
+lung multiciliated epithelial cell
+lung perichondrial fibroblast
+lung pericyte
+lung resident memory CD4-positive, alpha-beta T cell
+lung resident memory CD8-positive, alpha-beta T cell
+lung secretory cell
+lymphocyte
+macrophage
+mast cell
+mature B cell
+mature NK T cell
+mature alpha-beta T cell
+mature conventional dendritic cell
+megakaryocyte
+megakaryocyte progenitor cell
+megakaryocyte-erythroid progenitor cell
+memory B cell
+mesenchymal cell
+mesenchymal stem cell
+mesothelial cell
+mesothelial cell of pleura
+monocyte
+mononuclear leukocyte
+mononuclear phagocyte
+mucosal invariant T cell
+mucus secreting cell
+mucus secreting cell of bronchus submucosal gland
+mucus secreting cell of tracheobronchial tree submucosal gland
+multiciliated columnar cell of tracheobronchial tree
+multiciliated epithelial cell
+muscle cell
+myelinating Schwann cell
+myelocyte
+myeloid cell
+myeloid dendritic cell
+myeloid dendritic cell, human
+myeloid leukocyte
+myoepithelial cell
+myofibroblast cell
+naive B cell
+naive thymus-derived CD4-positive, alpha-beta T cell
+naive thymus-derived CD8-positive, alpha-beta T cell
+nasal mucosa goblet cell
+natural killer cell
+neural progenitor cell
+neuroendocrine cell
+neuroendocrine cell of epithelium of lobar bronchus
+neuron
+neutrophil
+non-classical monocyte
+non-myelinating Schwann cell
+paneth cell
+pericyte
+peripheral nervous system neuron
+plasma cell
+plasmablast
+plasmacytoid dendritic cell
+plasmacytoid dendritic cell, human
+pre-B-I cell
+precursor B cell
+primitive red blood cell
+primordial germ cell
+pro-B cell
+pro-T cell
+professional antigen presenting cell
+progenitor cell
+promonocyte
+promyelocyte
+pulmonary alveolar epithelial cell
+pulmonary alveolar type 1 cell
+pulmonary alveolar type 2 cell
+pulmonary artery endothelial cell
+pulmonary capillary endothelial cell
+pulmonary interstitial fibroblast
+pulmonary ionocyte
+pulmonary neuroendocrine cell
+regulatory T cell
+respiratory basal cell
+respiratory tract epithelial cell
+respiratory tract goblet cell
+respiratory tract hillock cell
+respiratory tract suprabasal cell
+reticulocyte
+secondary crest myofibroblast
+secretory cell
+serous cell of epithelium of lobular bronchiole
+serous cell of epithelium of trachea
+serous secreting cell
+serous secreting cell of bronchus submucosal gland
+small pre-B-II cell
+smooth muscle cell
+smooth muscle cell of the pulmonary artery
+squamous epithelial cell
+stem cell
+stratified epithelial cell
+stromal cell
+thymocyte
+thyroid follicular cell
+tracheal goblet cell
+tracheobronchial goblet cell
+tracheobronchial serous cell
+tracheobronchial smooth muscle cell
+unknown
+vascular associated smooth muscle cell
+vein endothelial cell
+vein endothelial cell of respiratory system
+ventricular cardiac muscle cell
+visceromotor neuron

@@ -1,0 +1,40 @@
+LingoCell - third-party attributions
+====================================
+
+LingoCell builds on the following open-source work. Their licences apply to the respective
+components.
+
+1. scGPT (Cui et al., Nat. Methods 2024) - MIT License, Copyright (c) 2022 suber
+   https://github.com/bowang-lab/scGPT
+   The expression encoder follows the scGPT architecture (joint gene-identity / expression-value
+   transformer). The gene vocabulary and the within-cell value-binning routine
+   (`lingocell/preprocess.py::bin_expression`) are adapted from scGPT.
+
+2. PubMedBERT (Gu et al., ACM Trans. Comput. Healthcare 2021) - MIT License, Copyright (c) Microsoft
+   https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext
+   Backbone of the text encoder. The `lingocell-sc` bundle contains the text-encoder weights used by
+   LingoCell and the PubMedBERT tokenizer vocabulary.
+
+3. TinyLlama-1.1B-Chat-v1.0 (Zhang et al., 2024) - Apache License 2.0
+   https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0
+   Base language model of the description decoder. LingoCell distributes its own decoder weights
+   separately from the public base model, which is fetched from the Hugging Face Hub at a pinned
+   revision. The `lingocell-description` bundle contains the TinyLlama tokenizer files.
+   `lingocell/nn/decoder.py` is an independent implementation of the LLaMA decoder architecture
+   written to be numerically consistent with the Hugging Face Transformers implementation (Apache License 2.0).
+
+4. MUSK (Xiang et al., Nature 2025) - see https://github.com/lilab-stanford/MUSK for licence terms
+   Optional H&E feature extractor of the spatial model (`lingocell/spatial/image.py`). MUSK code and
+   weights are not distributed with LingoCell.
+
+5. Gene lists
+   - Human housekeeping genes: HRT Atlas v1.0 (Hounkpe et al., Nucleic Acids Res. 2021).
+   - Dissociation-induced genes: van den Brink et al., Nat. Methods 2017.
+
+6. Data used for the bundled metadata and demonstration files
+   - Cell-type names, Cell Ontology definitions and the curated per-organ candidate lists are derived
+     from CZ CELLxGENE Discover (CZI Cell Science Program et al., Nucleic Acids Res. 2025) and the Cell
+     Ontology.
+   - `examples/data/demo_cells.h5ad`: 200 cells sampled from CZ CELLxGENE Discover Census.
+   - `examples/data/demo_visiumhd_colon.h5ad`: 3,000 cells of a Visium HD section of normal human
+     colon (GEO GSM8594570; Oliveira et al., Nat. Genet. 2025).

@@ -1,0 +1,106 @@
+B cell
+CD4-positive, CD25-positive, alpha-beta regulatory T cell
+CD4-positive, alpha-beta T cell
+CD8-positive, alpha-beta T cell
+IgA plasma cell
+IgG plasma cell
+MHC-II-positive classical monocyte
+T cell
+activated type II NK T cell
+alternatively activated macrophage
+cell of skeletal muscle
+chondrocyte
+classical monocyte
+collagen secreting cell
+columnar/cuboidal epithelial cell
+conventional dendritic cell
+cord blood hematopoietic stem cell
+cytotoxic T cell
+dendritic cell
+effector memory CD8-positive, alpha-beta T cell
+endocrine cell
+endothelial cell
+endothelial cell of arteriole
+endothelial cell of lymphatic vessel
+endothelial cell of vascular tree
+enterocyte
+epithelial cell
+epithelial cell of early distal convoluted tubule
+epithelial cell of proximal tubule
+epithelial cell of proximal tubule segment 1
+epithelial cell of proximal tubule segment 3
+erythroblast
+erythroid lineage cell
+erythroid progenitor cell
+fibroblast
+gamma-delta T cell
+glomerular capillary endothelial cell
+innate lymphoid cell
+intermediate monocyte
+interstitial cell
+kidney capillary endothelial cell
+kidney cell
+kidney collecting duct alpha-intercalated cell
+kidney collecting duct cell
+kidney collecting duct intercalated cell
+kidney collecting duct principal cell
+kidney connecting tubule epithelial cell
+kidney connecting tubule principal cell
+kidney distal convoluted tubule epithelial cell
+kidney epithelial cell
+kidney interstitial alternatively activated macrophage
+kidney interstitial cell
+kidney interstitial fibroblast
+kidney loop of Henle ascending limb epithelial cell
+kidney loop of Henle cortical thick ascending limb epithelial cell
+kidney loop of Henle descending limb epithelial cell
+kidney loop of Henle epithelial cell
+kidney loop of Henle thick ascending limb epithelial cell
+kidney loop of Henle thin ascending limb epithelial cell
+kidney loop of Henle thin descending limb epithelial cell
+kidney proximal convoluted tubule epithelial cell
+leukocyte
+lymphocyte
+macrophage
+macula densa epithelial cell
+mast cell
+mature NK T cell
+megakaryocyte
+mesangial cell
+mesenchymal stem cell
+mesonephric nephron tubule epithelial cell
+monocyte
+mononuclear phagocyte
+myeloid cell
+myeloid dendritic cell
+myofibroblast cell
+naive thymus-derived CD8-positive, alpha-beta T cell
+natural killer cell
+neural cell
+neuron
+neutrophil
+non-classical monocyte
+papillary tips cell
+parietal epithelial cell
+pericyte
+peritubular capillary endothelial cell
+plasma cell
+plasmacytoid dendritic cell
+plasmacytoid dendritic cell, human
+podocyte
+primordial germ cell
+professional antigen presenting cell
+renal alpha-intercalated cell
+renal beta-intercalated cell
+renal intercalated cell
+renal interstitial pericyte
+renal principal cell
+smooth muscle cell
+stratified epithelial cell
+stromal cell
+taste receptor cell
+unknown
+unswitched memory B cell
+vasa recta ascending limb cell
+vasa recta descending limb cell
+vascular associated smooth muscle cell

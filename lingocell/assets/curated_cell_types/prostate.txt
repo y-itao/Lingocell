@@ -1,0 +1,24 @@
+B cell
+CD4-positive, alpha-beta T cell
+CD8-positive, alpha-beta T cell
+T cell
+basal cell
+basal cell of prostate epithelium
+dendritic cell
+endocrine cell
+endothelial cell
+enterocyte
+epithelial cell
+erythrocyte
+fibroblast
+luminal cell of prostate epithelium
+macrophage
+mast cell
+mature NK T cell
+monocyte
+neutrophil
+professional antigen presenting cell
+smooth muscle cell
+stem cell
+stratified epithelial cell
+stromal cell

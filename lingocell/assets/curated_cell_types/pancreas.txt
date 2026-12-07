@@ -1,0 +1,60 @@
+B cell
+CD4-positive, alpha-beta T cell
+CD8-positive, alpha-beta T cell
+Schwann cell
+Sertoli cell
+T cell
+acinar cell
+basal cell
+cell of skeletal muscle
+classical monocyte
+cord blood hematopoietic stem cell
+dendritic cell
+endocrine cell
+endothelial cell
+endothelial cell of lymphatic vessel
+endothelial cell of vascular tree
+enteric neuron
+enterocyte
+enteroendocrine cell
+epithelial cell
+epithelial cell of exocrine pancreas
+epithelial cell of pancreas
+erythroblast
+erythroid lineage cell
+erythroid progenitor cell
+fibroblast
+glial cell
+hepatic stellate cell
+innate lymphoid cell
+intermediate monocyte
+leukocyte
+macrophage
+mast cell
+mature NK T cell
+mesenchymal stem cell
+mesodermal cell
+mesothelial cell
+monocyte
+myeloid cell
+natural killer cell
+neuroendocrine cell
+neuron
+neutrophil
+non-classical monocyte
+pancreatic A cell
+pancreatic D cell
+pancreatic PP cell
+pancreatic acinar cell
+pancreatic ductal cell
+pancreatic epsilon cell
+pancreatic stellate cell
+pericyte
+plasma cell
+primordial germ cell
+professional antigen presenting cell
+pulmonary alveolar type 1 cell
+smooth muscle cell
+stem cell
+stromal cell
+type B pancreatic cell

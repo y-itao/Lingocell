@@ -1,0 +1,207 @@
+cell_type,display_class,n_pretraining_cells
+pulmonary alveolar type 2 cell,Airway / Lung epi,649732
+multiciliated columnar cell of tracheobronchial tree,Airway / Lung epi,629166
+ciliated cell,Airway / Lung epi,356362
+pulmonary alveolar type 1 cell,Airway / Lung epi,220822
+alveolar adventitial fibroblast,Airway / Lung epi,113778
+bronchus fibroblast of lung,Airway / Lung epi,101430
+tracheobronchial smooth muscle cell,Airway / Lung epi,101164
+pulmonary artery endothelial cell,Airway / Lung epi,95731
+multiciliated epithelial cell,Airway / Lung epi,90048
+ciliated epithelial cell,Airway / Lung epi,56147
+respiratory tract multiciliated cell,Airway / Lung epi,45465
+tracheobronchial serous cell,Airway / Lung epi,33257
+brush cell of tracheobronchial tree,Airway / Lung epi,28476
+serous secreting cell of bronchus submucosal gland,Airway / Lung epi,24129
+plasma cell,B / Plasma,590022
+B cell,B / Plasma,574685
+IgA plasma cell,B / Plasma,519965
+club cell,B / Plasma,453753
+memory B cell,B / Plasma,399405
+naive B cell,B / Plasma,321229
+IgG plasma cell,B / Plasma,260476
+germinal center B cell,B / Plasma,219555
+plasmacytoid dendritic cell,B / Plasma,175553
+mature B cell,B / Plasma,130571
+plasmablast,B / Plasma,96089
+transitional stage B cell,B / Plasma,80759
+IgM plasma cell,B / Plasma,58848
+late pro-B cell,B / Plasma,43183
+conventional dendritic cell,Dendritic,304730
+CD1c-positive myeloid dendritic cell,Dendritic,230972
+dendritic cell,Dendritic,199374
+"myeloid dendritic cell, human",Dendritic,57260
+"dendritic cell, human",Dendritic,51975
+monocyte-derived dendritic cell,Dendritic,48545
+pre-conventional dendritic cell,Dendritic,31577
+myeloid dendritic cell,Dendritic,21441
+mature conventional dendritic cell,Dendritic,11375
+CD141-positive myeloid dendritic cell,Dendritic,8876
+liver dendritic cell,Dendritic,7609
+common dendritic progenitor,Dendritic,5327
+"Axl+ dendritic cell, human",Dendritic,4004
+endothelial cell,Endothelial,704998
+vein endothelial cell,Endothelial,475215
+capillary endothelial cell,Endothelial,448698
+blood vessel endothelial cell,Endothelial,354990
+endothelial cell of lymphatic vessel,Endothelial,269547
+endothelial tip cell,Endothelial,227744
+endothelial cell of artery,Endothelial,192450
+endothelial cell of vascular tree,Endothelial,175462
+endothelial cell of venule,Endothelial,161371
+endothelial cell of placenta,Endothelial,141063
+cardiac endothelial cell,Endothelial,113036
+vein endothelial cell of respiratory system,Endothelial,111062
+endothelial cell of arteriole,Endothelial,102003
+endothelial cell of hepatic sinusoid,Endothelial,90426
+fenestrated endothelial cell,Endothelial,80450
+fibroblast,Fibroblast,930584
+fibroblast of cardiac tissue,Fibroblast,455587
+stromal cell,Fibroblast,406650
+skin fibroblast,Fibroblast,377795
+mesenchymal cell,Fibroblast,264375
+stromal cell of ovary,Fibroblast,198814
+mesenchymal stem cell,Fibroblast,152444
+embryonic fibroblast,Fibroblast,77545
+fibroblast of dermis,Fibroblast,71826
+fibroblast of breast,Fibroblast,65617
+thymic fibroblast type 1,Fibroblast,62908
+mesenchymal stem cell of adipose tissue,Fibroblast,62608
+thymic fibroblast type 2,Fibroblast,50274
+fibroblast of lung,Fibroblast,44646
+muscle fibroblast,Fibroblast,44051
+oligodendrocyte,Glia,974935
+astrocyte,Glia,719346
+oligodendrocyte precursor cell,Glia,436869
+Schwann cell,Glia,190952
+radial glial cell,Glia,123284
+non-myelinating Schwann cell,Glia,71008
+glial cell,Glia,64959
+retinal astrocyte,Glia,59870
+astrocyte of the cerebral cortex,Glia,56504
+myelinating Schwann cell,Glia,39200
+ependymal cell,Glia,21357
+forebrain radial glial cell,Glia,21070
+enteroglial cell,Glia,20937
+Schwann cell precursor,Glia,20552
+macroglial cell,Glia,10458
+committed oligodendrocyte precursor,Glia,8169
+enterocyte,Gut epithelium,506947
+colonocyte,Gut epithelium,251559
+intestinal epithelial cell,Gut epithelium,199612
+enteroendocrine cell,Gut epithelium,89172
+enterocyte of epithelium proper of duodenum,Gut epithelium,78239
+intestinal crypt stem cell of colon,Gut epithelium,50176
+enterocyte of epithelium proper of ileum,Gut epithelium,41531
+early colonocyte,Gut epithelium,37569
+paneth cell,Gut epithelium,33446
+BEST4+ enterocyte,Gut epithelium,29162
+enterocyte of epithelium of large intestine,Gut epithelium,27202
+intestinal crypt stem cell,Gut epithelium,26684
+type EC enteroendocrine cell,Gut epithelium,24192
+type G enteroendocrine cell,Gut epithelium,12810
+paneth cell of epithelium of small intestine,Gut epithelium,11634
+enterocyte of epithelium of small intestine,Gut epithelium,10381
+type B pancreatic cell,Hepato / Pancreatic,604883
+pancreatic A cell,Hepato / Pancreatic,567348
+pancreatic ductal cell,Hepato / Pancreatic,246155
+hepatocyte,Hepato / Pancreatic,245266
+acinar cell,Hepato / Pancreatic,167900
+periportal region hepatocyte,Hepato / Pancreatic,158711
+pancreatic acinar cell,Hepato / Pancreatic,143521
+acinar cell of salivary gland,Hepato / Pancreatic,125727
+centrilobular region hepatocyte,Hepato / Pancreatic,115940
+pancreatic D cell,Hepato / Pancreatic,110180
+pancreatic stellate cell,Hepato / Pancreatic,86525
+midzonal region hepatocyte,Hepato / Pancreatic,54536
+pancreatic PP cell,Hepato / Pancreatic,30848
+pancreatic epsilon cell,Hepato / Pancreatic,8806
+cortical cell of adrenal gland,Kidney epithelium,489305
+kidney loop of Henle thick ascending limb epithelial cell,Kidney epithelium,474869
+kidney collecting duct principal cell,Kidney epithelium,341304
+kidney collecting duct intercalated cell,Kidney epithelium,212338
+mesangial cell,Kidney epithelium,183267
+kidney distal convoluted tubule epithelial cell,Kidney epithelium,162049
+kidney interstitial fibroblast,Kidney epithelium,148938
+kidney loop of Henle thin descending limb epithelial cell,Kidney epithelium,136582
+kidney connecting tubule epithelial cell,Kidney epithelium,124739
+kidney loop of Henle thin ascending limb epithelial cell,Kidney epithelium,67949
+podocyte,Kidney epithelium,61487
+kidney proximal convoluted tubule epithelial cell,Kidney epithelium,57120
+kidney loop of Henle ascending limb epithelial cell,Kidney epithelium,55488
+renal interstitial pericyte,Kidney epithelium,54726
+kidney loop of Henle epithelial cell,Kidney epithelium,46984
+alveolar macrophage,Mono / Macrophage,1034142
+macrophage,Mono / Macrophage,741498
+monocyte,Mono / Macrophage,589049
+elicited macrophage,Mono / Macrophage,486472
+classical monocyte,Mono / Macrophage,432200
+microglial cell,Mono / Macrophage,420321
+non-classical monocyte,Mono / Macrophage,254254
+CD14-positive monocyte,Mono / Macrophage,241850
+granulocyte monocyte progenitor cell,Mono / Macrophage,127813
+perivascular macrophage,Mono / Macrophage,104510
+alternatively activated macrophage,Mono / Macrophage,90300
+Kupffer cell,Mono / Macrophage,79842
+lung interstitial macrophage,Mono / Macrophage,74927
+"CD14-positive, CD16-positive monocyte",Mono / Macrophage,74347
+"CD14-low, CD16-positive monocyte",Mono / Macrophage,72140
+cardiac muscle cell,Muscle / Pericyte,664333
+pericyte,Muscle / Pericyte,377669
+smooth muscle cell,Muscle / Pericyte,338412
+vascular associated smooth muscle cell,Muscle / Pericyte,262199
+ciliary muscle cell,Muscle / Pericyte,211071
+fast muscle cell,Muscle / Pericyte,191715
+regular ventricular cardiac myocyte,Muscle / Pericyte,188444
+slow muscle cell,Muscle / Pericyte,158858
+type I muscle cell,Muscle / Pericyte,145277
+regular atrial cardiac myocyte,Muscle / Pericyte,143409
+type II muscle cell,Muscle / Pericyte,123550
+uterine smooth muscle cell,Muscle / Pericyte,122625
+skeletal muscle satellite stem cell,Muscle / Pericyte,120225
+blood vessel smooth muscle cell,Muscle / Pericyte,119840
+cardiac muscle myoblast,Muscle / Pericyte,83621
+cell of skeletal muscle,Muscle / Pericyte,77294
+"decidual natural killer cell, human",NK / ILC,151640
+"CD16-positive, CD56-dim natural killer cell, human",NK / ILC,143577
+"CD16-negative, CD56-bright natural killer cell, human",NK / ILC,139362
+innate lymphoid cell,NK / ILC,98833
+immature innate lymphoid cell,NK / ILC,87122
+"group 3 innate lymphoid cell, human",NK / ILC,86779
+group 3 innate lymphoid cell,NK / ILC,68817
+group 1 innate lymphoid cell,NK / ILC,66913
+"CD34-negative, CD117-positive innate lymphoid cell, human",NK / ILC,49567
+group 2 innate lymphoid cell,NK / ILC,12509
+"NKp44-negative group 3 innate lymphoid cell, human",NK / ILC,4606
+"NKp44-positive group 3 innate lymphoid cell, human",NK / ILC,3787
+"CD34-positive, CD56-positive, CD117-positive common innate lymphoid precursor, human",NK / ILC,2779
+L2/3 intratelencephalic projecting glutamatergic neuron,Neuron,695261
+VIP GABAergic cortical interneuron,Neuron,422737
+pvalb GABAergic cortical interneuron,Neuron,345904
+sst GABAergic cortical interneuron,Neuron,343839
+L2/3-6 intratelencephalic projecting glutamatergic neuron,Neuron,323414
+lamp5 GABAergic cortical interneuron,Neuron,250173
+L6 intratelencephalic projecting glutamatergic neuron,Neuron,196552
+L6 corticothalamic-projecting glutamatergic cortical neuron,Neuron,183714
+GABAergic neuron,Neuron,159256
+neural cell,Neuron,150122
+L5/6 near-projecting glutamatergic neuron,Neuron,135072
+L6b glutamatergic neuron of the primary motor cortex,Neuron,124110
+retinal bipolar neuron,Neuron,123123
+glutamatergic neuron,Neuron,67676
+cerebral cortex neuron,Neuron,55643
+"CD8-positive, alpha-beta T cell",T cell,972858
+T cell,T cell,862138
+"CD4-positive, alpha-beta T cell",T cell,814399
+malignant cell,T cell,638860
+regulatory T cell,T cell,565205
+nasal mucosa goblet cell,T cell,485468
+"CD8-positive, alpha-beta memory T cell",T cell,481792
+mast cell,T cell,345428
+gamma-delta T cell,T cell,329626
+goblet cell,T cell,303876
+"CD4-positive, alpha-beta memory T cell",T cell,248807
+"CD4-positive, CD25-positive, alpha-beta regulatory T cell",T cell,235569
+"double-positive, alpha-beta thymocyte",T cell,231650
+"central memory CD4-positive, alpha-beta T cell",T cell,219443
+"naive thymus-derived CD4-positive, alpha-beta T cell",T cell,207137

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use LingoCell in your research, please cite the manuscript below."
+type: software
+title: "LingoCell interprets gene perturbations through natural language and tissue niches"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/y-itao/Lingocell"
+url: "https://lingocell.com/"
+authors:
+  - family-names: Yang
+    given-names: Yitao
+  - family-names: Xu
+    given-names: Wanzhe
+  - family-names: Zhang
+    given-names: Zhenhua
+  - family-names: Cui
+    given-names: Yang
+  - family-names: Yu
+    given-names: Xin
+  - family-names: Gu
+    given-names: Wenchao
+  - family-names: Wang
+    given-names: Junjian
+  - family-names: Nakai
+    given-names: Kenta

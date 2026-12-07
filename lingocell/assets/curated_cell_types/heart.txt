@@ -1,0 +1,60 @@
+cardiac muscle cell
+fibroblast of cardiac tissue
+endocardial cell
+mural cell
+cardiac blood vessel endothelial cell
+myeloid cell
+regular ventricular cardiac myocyte
+endothelial cell
+mesothelial cell
+regular atrial cardiac myocyte
+cardiac endothelial cell
+fibroblast
+lymphocyte
+cardiac muscle myoblast
+cardiac neuron
+pericyte
+adipocyte
+immature innate lymphoid cell
+capillary endothelial cell
+smooth muscle cell
+mononuclear phagocyte
+ventricular cardiac muscle cell
+endothelial cell of artery
+macrophage
+T cell
+Schwann cell
+vein endothelial cell
+mesothelial cell of epicardium
+epicardial adipocyte
+smooth muscle myoblast
+stromal cell
+mast cell
+neuronal receptor cell
+endothelial cell of vascular tree
+vascular associated smooth muscle cell
+fetal cardiomyocyte
+CD14-positive, CD16-positive monocyte
+endothelial cell of lymphatic vessel
+microcirculation associated smooth muscle cell
+dermis microvascular lymphatic vessel endothelial cell
+blood vessel smooth muscle cell
+innate lymphoid cell
+leukocyte
+CD4-positive, alpha-beta cytotoxic T cell
+cardiac mesenchymal cell
+adipocyte of epicardial fat of left ventricle
+activated CD8-positive, alpha-beta T cell
+visceromotor neuron
+natural killer cell
+CD8-positive, alpha-beta cytotoxic T cell
+neutrophil
+dendritic cell
+monocyte
+activated CD4-positive, alpha-beta T cell
+plasma cell
+B cell
+mature NK T cell
+neuron
+mesenchymal stem cell
+CD14-positive monocyte

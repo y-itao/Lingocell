@@ -1,0 +1,77 @@
+fibroblast of mammary gland
+luminal adaptive secretory precursor cell of mammary gland
+luminal hormone-sensing cell of mammary gland
+luminal epithelial cell of mammary gland
+basal-myoepithelial cell of mammary gland
+perivascular cell
+basal cell
+blood vessel endothelial cell
+mammary gland epithelial cell
+endothelial tip cell
+vein endothelial cell
+malignant cell
+fibroblast
+vascular associated smooth muscle cell
+CD4-positive helper T cell
+T cell
+leukocyte
+endothelial cell of lymphatic vessel
+capillary endothelial cell
+endothelial cell of artery
+CD4-positive, CD25-positive, CCR4-positive, alpha-beta regulatory T cell
+myeloid cell
+pericyte
+alternatively activated macrophage
+exhausted T cell
+inflammatory macrophage
+CD8-positive, alpha-beta memory T cell
+conventional dendritic cell
+CD8-positive, alpha-beta regulatory T cell
+endothelial cell
+IgG plasma cell
+fibroblast of breast
+naive T cell
+cycling macrophage
+cycling T cell
+adipocyte of breast
+class switched memory B cell
+macrophage
+lactocyte
+progenitor cell of mammary luminal epithelium
+endothelial cell of vascular tree
+T follicular helper cell
+vascular lymphangioblast
+natural killer cell
+effector memory CD8-positive, alpha-beta T cell
+B cell
+mast cell
+myofibroblast cell
+IgA plasma cell
+effector memory CD4-positive, alpha-beta T cell
+memory B cell
+activated CD4-positive, alpha-beta T cell
+mature NK T cell
+CD4-positive, alpha-beta T cell
+mononuclear phagocyte
+myeloid dendritic cell
+plasmablast
+Tc1 cell
+activated CD8-positive, alpha-beta T cell
+regulatory T cell
+classical monocyte
+unswitched memory B cell
+CD8-positive, alpha-beta T cell
+plasmacytoid dendritic cell
+lymphocyte
+mural cell
+plasmacytoid dendritic cell, human
+non-classical monocyte
+monocyte
+naive B cell
+naive thymus-derived CD4-positive, alpha-beta T cell
+adipocyte
+gamma-delta T cell
+cycling stromal cell
+neutrophil
+plasma cell
+dendritic cell

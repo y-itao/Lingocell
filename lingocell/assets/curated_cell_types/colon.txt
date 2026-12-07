@@ -1,0 +1,122 @@
+stem cell
+IgA plasma cell
+gut absorptive cell
+transit amplifying cell
+colonocyte
+germinal center B cell
+IgG plasma cell
+goblet cell
+colon epithelial cell
+gamma-delta T cell
+naive B cell
+enterocyte
+CD4-positive, CD25-positive, alpha-beta regulatory T cell
+intestinal epithelial cell
+T follicular helper cell
+T-helper 17 cell
+intestine goblet cell
+gastrointestinal tract (lamina propria) macrophage
+monocyte
+memory B cell
+colon goblet cell
+intestinal crypt stem cell of colon
+CD8-positive, alpha-beta memory T cell
+plasma cell
+fibroblast
+transit amplifying cell of colon
+mature B cell
+activated CD4-positive, alpha-beta T cell
+regulatory T cell
+early colonocyte
+mast cell
+macrophage
+mature NK T cell
+effector CD8-positive, alpha-beta T cell
+CD8-positive, alpha-beta T cell
+CD4-positive, alpha-beta memory T cell
+enterocyte of epithelium of large intestine
+tuft cell of colon
+enteric smooth muscle cell
+CD4-positive, alpha-beta T cell
+T cell
+plasmacytoid dendritic cell
+BEST4+ enterocyte
+effector memory CD8-positive, alpha-beta T cell
+myofibroblast cell
+group 3 innate lymphoid cell
+capillary endothelial cell
+pericyte
+gut endothelial cell
+colon endothelial cell
+enteroglial cell
+vein endothelial cell
+enteroendocrine cell
+malignant cell
+T-helper 1 cell
+naive thymus-derived CD4-positive, alpha-beta T cell
+naive T cell
+mononuclear phagocyte
+endothelial cell of artery
+intestinal crypt stem cell
+tuft cell
+large intestine goblet cell
+endothelial cell of venule
+mature conventional dendritic cell
+conventional dendritic cell
+B cell
+BEST4+ colonocyte
+stromal cell
+mesothelial cell
+granulocyte
+CD16-negative, CD56-bright natural killer cell, human
+endothelial cell
+vascular associated smooth muscle cell
+CD8-alpha-beta-positive, alpha-beta intraepithelial T cell
+activated CD8-positive, alpha-beta T cell
+naive thymus-derived CD8-positive, alpha-beta T cell
+mesenchymal cell
+IgM plasma cell
+intestinal enteroendocrine cell
+TREM2-positive macrophage
+myeloid leukocyte
+plasmablast
+leukocyte
+glial cell
+paneth cell of colon
+intestinal tuft cell
+neural crest cell
+dendritic cell
+colon macrophage
+cycling T cell
+endothelial cell of lymphatic vessel
+smooth muscle cell
+mucosal invariant T cell
+tuft cell of small intestine
+enteric neuron
+endothelial tip cell
+peripheral nervous system neuron
+enteroendocrine cell of colon
+type EC enteroendocrine cell
+fibroblastic reticular cell
+follicular B cell
+natural killer cell
+neuron
+innate lymphoid cell
+CD16-positive, CD56-dim natural killer cell, human
+inhibitory motor neuron
+motor neuron
+dendritic cell, human
+paneth cell
+M cell of gut
+myeloid cell
+primary sensory neuron (sensu Teleostei)
+Schwann cell
+migratory enteric neural crest cell
+type L enteroendocrine cell
+memory T cell
+plasmacytoid dendritic cell, human
+neutrophil
+immature B cell
+mesenchymal lymphangioblast
+Langerhans cell
+reticular cell

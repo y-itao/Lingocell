@@ -1,0 +1,23 @@
+# Versions used to validate this release (Python 3.10, CUDA 12.8).
+# Install the PyTorch build that matches your platform first (https://pytorch.org/get-started/locally/).
+torch==2.10.0
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.3.3
+anndata==0.11.4
+scikit-learn==1.6.1
+safetensors==0.7.0
+transformers==4.41.2
+tokenizers==0.19.1
+huggingface-hub==0.36.2
+tqdm
+
+# optional - downstream analysis (lingocell[analysis])
+scanpy==1.11.5
+pynndescent<0.6
+leidenalg==0.11.0
+igraph==1.0.0
+scib-metrics==0.5.6
+matplotlib==3.10.9
+seaborn>=0.12
+gdown>=5.0

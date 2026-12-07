@@ -1,0 +1,30 @@
+short_name,family,cell_type
+CD4 T,T/NK,"CD4-positive, alpha-beta T cell"
+CD8 T,T/NK,"CD8-positive, alpha-beta T cell"
+Treg,T/NK,regulatory T cell
+Tfh,T/NK,T follicular helper cell
+gdT,T/NK,gamma-delta T cell
+NK,T/NK,natural killer cell
+naive B,B/Plasma,naive B cell
+memory B,B/Plasma,memory B cell
+GC B,B/Plasma,germinal center B cell
+plasma,B/Plasma,plasma cell
+plasmablast,B/Plasma,plasmablast
+cMono,Myeloid,classical monocyte
+ncMono,Myeloid,non-classical monocyte
+Macro,Myeloid,macrophage
+cDC,Myeloid,conventional dendritic cell
+pDC,Myeloid,plasmacytoid dendritic cell
+HSC,Hematopoietic,hematopoietic stem cell
+MPP,Hematopoietic,hematopoietic multipotent progenitor cell
+CMP,Hematopoietic,common myeloid progenitor
+MEP,Hematopoietic,megakaryocyte-erythroid progenitor cell
+EryProg,Hematopoietic,erythroid progenitor cell
+MegaProg,Hematopoietic,megakaryocyte progenitor cell
+Mega,Hematopoietic,megakaryocyte
+alpha,Islet,pancreatic A cell
+beta,Islet,type B pancreatic cell
+delta,Islet,pancreatic D cell
+PP,Islet,pancreatic PP cell
+acinar,Exocrine,pancreatic acinar cell
+ductal,Exocrine,pancreatic ductal cell

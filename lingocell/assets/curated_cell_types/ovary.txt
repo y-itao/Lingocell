@@ -1,0 +1,41 @@
+B cell
+CD4-positive, alpha-beta T cell
+CD8-positive, alpha-beta T cell
+Sertoli cell
+T cell
+blood vessel endothelial cell
+blood vessel smooth muscle cell
+cell of skeletal muscle
+classical monocyte
+cord blood hematopoietic stem cell
+dendritic cell
+endothelial cell
+endothelial cell of lymphatic vessel
+epithelial cell
+erythroid lineage cell
+erythroid progenitor cell
+fibroblast
+glandular secretory epithelial cell
+glial cell
+granulosa cell
+innate lymphoid cell
+leukocyte
+macrophage
+mast cell
+mature NK T cell
+mesenchymal stem cell
+monocyte
+mononuclear phagocyte
+myeloid dendritic cell
+natural killer cell
+neutrophil
+ovarian surface epithelial cell
+pericyte
+plasma cell
+plasmacytoid dendritic cell
+primordial germ cell
+professional antigen presenting cell
+smooth muscle cell
+stromal cell
+stromal cell of ovary
+theca cell

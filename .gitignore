@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Model weights and public tutorial datasets are distributed externally (Google Drive)
+checkpoints/*/
+checkpoints/*.tar.gz
+tutorials/data/*.h5ad
+*.safetensors
+*.pt
+*.pth
+
+# Analysis outputs
+outputs/
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
